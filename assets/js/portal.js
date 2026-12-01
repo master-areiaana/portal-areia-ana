@@ -25,13 +25,14 @@ return list;
 function normalizePortalResources(modules,resources){
 const list=[...(resources||[])];
 const ativo=modules.find((m)=>m.codigo==='ativo'||m.codigo==='ativos');
-if(ativo && !list.some((r)=>r.module_id===ativo.id && (r.codigo==='ativo_sistema'||r.url==='https://plataforma-ativos.onrender.com/imoveis-venda'))){
+list.forEach((r)=>{if(r.url==='https://plataforma-ativos.onrender.com/imoveis-venda')r.url='https://plataforma-ativos.onrender.com/dashboard';});
+if(ativo && !list.some((r)=>r.module_id===ativo.id && (r.codigo==='ativo_sistema'||r.url==='https://plataforma-ativos.onrender.com/dashboard'))){
   list.push({
     module_id:ativo.id,
     codigo:'ativo_sistema',
     titulo:'Sistema de Ativo',
     subtitulo:'Imóveis à venda',
-    url:'https://plataforma-ativos.onrender.com/imoveis-venda',
+    url:'https://plataforma-ativos.onrender.com/dashboard',
     target:'_blank',
     ordem:1
   });
