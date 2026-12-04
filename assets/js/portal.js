@@ -80,7 +80,7 @@ const painelDiretoria=list.find((r)=>r.codigo==='ind_painel_diretoria_topcon_bi'
 if(painelDiretoria){
   painelDiretoria.titulo='Painel Diretoria Topcon BI';
   painelDiretoria.subtitulo='Zoho Analytics';
-  painelDiretoria.url='https://analytics.zoho.com/workspace/1762700000040012018/view/1762700000230550749';
+  painelDiretoria.url='https://analytics.zoho.com/workspace/1762700000040012018/view/1762700000232186771';
   painelDiretoria.target='_blank';
   painelDiretoria.ordem=10;
 }else{
@@ -89,7 +89,7 @@ if(painelDiretoria){
     codigo:'ind_painel_diretoria_topcon_bi',
     titulo:'Painel Diretoria Topcon BI',
     subtitulo:'Zoho Analytics',
-    url:'https://analytics.zoho.com/workspace/1762700000040012018/view/1762700000230550749',
+    url:'https://analytics.zoho.com/workspace/1762700000040012018/view/1762700000232186771',
     target:'_blank',
     ordem:10
   });
@@ -102,7 +102,7 @@ if(painelDiretoria2Modulo&&!list.some((r)=>r.codigo==='ind_painel_diretoria_topc
     codigo:'ind_painel_diretoria_topcon_bi_2',
     titulo:'Painel Diretoria Topcon BI (2)',
     subtitulo:'Zoho Analytics · outra conta',
-    url:'https://analytics.zoho.com/workspace/1762700000040012018/view/1762700000232186771',
+    url:'https://analytics.zoho.com/workspace/1762700000040012018/view/1762700000230550749',
     target:'_blank',
     ordem:10.5
   });
