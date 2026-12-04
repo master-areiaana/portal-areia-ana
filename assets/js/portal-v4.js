@@ -14,6 +14,7 @@ const ABRIR_FORA=[
   'areiaana.bubbleapps.io',                // Bubble – Cargas: X-Frame-Options DENY
   'ctasmart.com.br',                       // CTA Smart: X-Frame-Options DENY
   'homolog.controle-ponto-proto.pages.dev',// Controle de Ponto: X-Frame-Options DENY
+  'analytics.zoho.com',                    // Zoho Analytics (Topcon BI): X-Frame-Options SAMEORIGIN
   'webmail-seguro.com.br',                 // E-mail Locaweb: X-Frame-Options SAMEORIGIN
   'superportal-empregador.vr.com.br',      // Ponto Mais: recusado dentro de iframe (teste no navegador)
   'https://master-areiaana.github.io/sistema-simplificado-cobranca/' // Cobrança: leva ao workers.dev, que tem frame-ancestors 'none'
