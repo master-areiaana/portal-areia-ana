@@ -95,19 +95,6 @@ if(painelDiretoria){
   });
 }
 
-const painelDiretoria2Modulo=(painelDiretoria&&painelDiretoria.module_id)||(indicadores&&indicadores.id);
-if(painelDiretoria2Modulo&&!list.some((r)=>r.codigo==='ind_painel_diretoria_topcon_bi_2')){
-  list.push({
-    module_id:painelDiretoria2Modulo,
-    codigo:'ind_painel_diretoria_topcon_bi_2',
-    titulo:'Painel Diretoria Topcon BI (2)',
-    subtitulo:'Zoho Analytics · outra conta',
-    url:'https://analytics.zoho.com/workspace/1762700000040012018/view/1762700000230550749',
-    target:'_blank',
-    ordem:10.5
-  });
-}
-
 return list.sort((a,b)=>(a.ordem||0)-(b.ordem||0));
 }
 
